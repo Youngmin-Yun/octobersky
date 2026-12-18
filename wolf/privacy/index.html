@@ -262,8 +262,8 @@
         <span class="lang-en" hidden>Privacy Policy</span>
       </h1>
       <div class="updated">
-        <span class="lang-ko">시행일: 2026년 12월 1일 · 운영자: October Sky</span>
-        <span class="lang-en" hidden>Effective: December 1, 2026 · Operated by October Sky</span>
+        <span class="lang-ko">시행일: 2027년 1월 1일 · 운영자: October Sky</span>
+        <span class="lang-en" hidden>Effective: January 1, 2027 · Operated by October Sky</span>
       </div>
     </div>
   </section>
@@ -276,12 +276,14 @@
       <div class="summary">
         <div class="summary-title">요약</div>
         <ul>
-          <li>회사는 회원가입이 없고, 이용자의 개별 운동 기록·건강·위치 정보를 회사 서버에 저장하지 않습니다.</li>
+          <li>운동 기록·분석 기능은 회원가입 없이 쓸 수 있으며, 회사는 이용자의 개별 운동 기록·건강·위치 정보를 회사 서버에 저장하지 않습니다.</li>
           <li>운동 기록은 이용자가 연결한 서비스(스트라바, 애플 건강, 삼성 헬스)에서 기기로 직접 받아와 기기 안에서만 처리합니다.</li>
           <li>이용자가 직접 요청한 경우에만 기록을 스트라바·삼성 헬스·자출사(bikejcs.com)로 보냅니다.</li>
           <li>건강 데이터는 광고·판매·분석 목적으로 쓰지 않으며 제3자에게 팔거나 넘기지 않습니다.</li>
           <li>앱 사용자 수와 운동 종류 분포를 파악하기 위해, 앱이 처음 실행될 때 만든 무작위 <strong>익명 설치 ID</strong>와 이용 날짜·운영체제·앱 버전, 최근 30일 동안 한 <strong>운동 종류</strong>만 회사 서버로 보냅니다. 이름이나 기기 고유번호, 광고 ID는 쓰지 않습니다.</li>
           <li><strong>순위 기능은 선택</strong>입니다. 참여에 동의한 경우에만 종목별 운동 합계(거리·획득 고도·운동 시간·운동 횟수)를 보내며, 설정에서 언제든 철회할 수 있고 철회하면 바로 지웁니다.</li>
+          <li><strong>커뮤니티는 선택</strong>입니다(WOLF 5.0.0부터). Apple 또는 Google로 로그인한 경우에만 닉네임과 이용자가 올린 글·댓글·사진을 회사 서버에 저장하며, 탈퇴하면 바로 숨기고 3개월 뒤 삭제합니다.</li>
+          <li>WOLF 5.0.0부터, 스트라바를 연결하면 새 운동이 있는지 빠르게 확인하기 위해 <strong>스트라바 연결 정보(암호화한 갱신용 토큰)</strong>를 회사 서버에 보관합니다. 서버는 이 정보로 운동 기록을 읽지 않으며, 앱을 90일 동안 쓰지 않으면 스트라바 연결을 끊고 삭제합니다.</li>
         </ul>
       </div>
 
@@ -290,7 +292,8 @@
         <thead><tr><th scope="col">구분</th><th scope="col">항목</th><th scope="col">목적</th><th scope="col">저장 위치</th></tr></thead>
         <tbody>
           <tr><td data-label="구분">앱 설정</td><td data-label="항목">단위, 목표, 주 시작 요일, 언어, 테마, 장비·정비(마일리지) 정보, 숨긴 운동, 위젯 설정</td><td data-label="목적">앱 기능 제공</td><td data-label="저장 위치">기기</td></tr>
-          <tr><td data-label="구분">스트라바 연동</td><td data-label="항목">스트라바 인증 토큰, 운동 기록(종류, 날짜, 거리, 시간, 경로, 고도, 심박·케이던스·파워 등), 장비 정보</td><td data-label="목적">운동 기록 표시·분석, 장비 누적거리 계산</td><td data-label="저장 위치">인증 토큰은 기기의 보안 저장소, 운동 기록은 화면 표시용으로만 사용</td></tr>
+          <tr><td data-label="구분">스트라바 연동</td><td data-label="항목">스트라바 인증 토큰, 운동 기록(종류, 날짜, 거리, 시간, 경로, 고도, 심박·케이던스·파워 등), 장비 정보</td><td data-label="목적">운동 기록 표시·분석, 장비 누적거리 계산</td><td data-label="저장 위치">인증 토큰은 기기의 보안 저장소, 운동 기록은 화면 표시용으로만 사용 (5.0.0부터 갱신용 토큰은 회사 서버에도 암호화해 보관 — 아래 줄과 7항)</td></tr>
+          <tr><td data-label="구분">스트라바 연결 정보 (5.0.0부터)</td><td data-label="항목">알아볼 수 없게 바꾼 스트라바 선수 번호, 암호화한 갱신용 토큰, 스트라바가 알려 준 마지막 변화 시각, 마지막 앱 사용 시각, 연결 해제 여부, 등록 시각</td><td data-label="목적">새 운동이 있는지 확인(스트라바 조회 횟수와 로딩 시간 줄이기), 오래 쓰지 않은 연결의 해제</td><td data-label="저장 위치">회사 서버(Cloudflare), 앱 전용 키는 기기의 보안 저장소 — 7항 참고</td></tr>
           <tr><td data-label="구분">애플 건강 (iOS)</td><td data-label="항목">운동, 경로, 심박 등 이용자가 허용한 항목</td><td data-label="목적">운동 기록 표시·분석</td><td data-label="저장 위치">기기</td></tr>
           <tr><td data-label="구분">삼성 헬스 (Android)</td><td data-label="항목">운동(종류, 시간, 거리, 속도, 고도, 심박·케이던스·파워 기록), 운동 경로, 심박수</td><td data-label="목적">운동 기록 표시·분석, 이용자가 선택한 경우 WOLF로 기록한 운동 저장</td><td data-label="저장 위치">기기 (빠른 표시를 위한 동기화 사본 포함)</td></tr>
           <tr><td data-label="구분">위치</td><td data-label="항목">GPS 위치(위도·경도·고도·시각)</td><td data-label="목적">RUN(경로 기록) 기능의 지도 표시와 운동 경로 기록</td><td data-label="저장 위치">기기</td></tr>
@@ -298,10 +301,11 @@
           <tr><td data-label="구분">자출사 연동 (선택)</td><td data-label="항목">자출사 아이디·비밀번호, 기본 교통비, 몸무게, 출발·도착 지역(동 이름), 등록할 라이딩 정보(날짜, 구분, 거리, 시간)</td><td data-label="목적">이용자가 요청할 때 자출사 자계부에 라이딩 등록, 출퇴근 일지 조회</td><td data-label="저장 위치">기기 (비밀번호는 보안 저장소)</td></tr>
           <tr><td data-label="구분">이용 통계</td><td data-label="항목">익명 설치 ID(앱 첫 실행 때 만든 무작위 값), 운영체제 종류, 앱 버전, 이용 날짜, 최근 30일 동안 한 운동 종류(자전거·러닝 같은 묶음과 세부 종목)와 그중 가장 많이 한 종류</td><td data-label="목적">하루·한 달 사용자 수와 버전별 이용 현황 파악, 사용자의 운동 종류 분포 파악(내부 운영 참고용)</td><td data-label="저장 위치">설치 ID는 기기, 이용 기록은 회사 서버(Cloudflare)</td></tr>
           <tr><td data-label="구분">순위 참여 (선택)</td><td data-label="항목">순위용 임의 식별 번호(익명 설치 ID와 별도), 종목별 운동 합계(거리·획득 고도·운동 시간·운동 횟수), 기간(주·월·연), 운영체제 종류, 앱 버전</td><td data-label="목적">참여자 간 주간·월간·연간 순위 산정과 표시</td><td data-label="저장 위치">식별 번호는 기기, 합계는 회사 서버(Cloudflare) — 5항 참고</td></tr>
+          <tr><td data-label="구분">커뮤니티 (선택, 5.0.0부터)</td><td data-label="항목">Apple·Google 로그인으로 받는 계정 식별 정보(알아볼 수 없게 바꾼 값), 닉네임, 이용자가 쓴 글·댓글, 게시글 사진, 스토리 사진, 좋아요·신고·차단 기록, 알림 목록, 알림을 보내기 위한 기기 알림 토큰, 운영체제 종류, 앱 버전</td><td data-label="목적">커뮤니티(게시판·스토리) 제공, 댓글·좋아요 등 알림 전달, 신고 확인과 이용 규칙 위반 대응</td><td data-label="저장 위치">회사 서버(Cloudflare, 사진은 Cloudflare R2), 로그인 정보는 기기의 보안 저장소 — 6항 참고</td></tr>
           <tr><td data-label="구분">공지·광고 팝업</td><td data-label="항목">"다시 보지 않기"·"오늘 하루 보지 않기"를 누른 팝업 기록</td><td data-label="목적">같은 공지·광고를 다시 띄우지 않기</td><td data-label="저장 위치">기기</td></tr>
         </tbody>
       </table></div>
-      <p>앱은 회원가입을 받지 않으며 이름, 전화번호, 이메일 같은 정보를 수집하지 않습니다.</p>
+      <p>운동 기록·분석 기능은 회원가입 없이 쓸 수 있습니다. 커뮤니티에 로그인한 경우에도 회사는 이름, 전화번호, 이메일 주소를 저장하지 않습니다.</p>
 
       <h2>2. 건강·운동 데이터 (애플 건강, 삼성 헬스)</h2>
       <ul>
@@ -329,12 +333,16 @@
         <thead><tr><th scope="col">받는 곳</th><th scope="col">보내는 정보</th><th scope="col">언제</th></tr></thead>
         <tbody>
           <tr><td data-label="받는 곳"><a href="https://www.strava.com/legal/privacy" target="_blank" rel="noopener">Strava</a></td><td data-label="보내는 정보">인증 정보, 운동 기록 조회 요청, (선택 시) RUN 기록 GPX, 수정한 제목·내용</td><td data-label="언제">스트라바를 연결하고 이용할 때</td></tr>
+          <tr><td data-label="받는 곳">스트라바 연결 서버 (Cloudflare)</td><td data-label="보내는 정보">스트라바 접근 토큰(본인 확인에 한 번 쓰고 저장하지 않음)과 갱신용 토큰, 앱 전용 키, 마지막으로 확인한 시각</td><td data-label="언제">5.0.0부터, 스트라바를 연결했을 때·갱신용 토큰이 바뀔 때·앱이 새 운동이 있는지 확인할 때</td></tr>
           <tr><td data-label="받는 곳"><a href="https://www.samsung.com/sec/info/privacy/" target="_blank" rel="noopener">삼성 헬스</a> (기기 안의 삼성 헬스 앱)</td><td data-label="보내는 정보">(선택 시) RUN 기록(종류, 시간, 거리, 경로, 고도)</td><td data-label="언제">RUN 기록 저장 위치를 삼성 헬스로 정했을 때</td></tr>
           <tr><td data-label="받는 곳">자출사 (bikejcs.com)</td><td data-label="보내는 정보">자출사 아이디·비밀번호, 등록할 라이딩 정보(날짜, 구분, 거리, 시간, 교통비, 몸무게, 출발·경유·도착 동 이름)</td><td data-label="언제">이용자가 "자계부 등록"을 누를 때, 출퇴근 일지를 열 때</td></tr>
           <tr><td data-label="받는 곳">카카오 지도 / OpenStreetMap</td><td data-label="보내는 정보">지도 화면에 필요한 지도 영역 정보 (지도 업체가 접속 기록을 남길 수 있음)</td><td data-label="언제">지도를 볼 때 (국내는 카카오 지도, 해외는 OpenStreetMap)</td></tr>
           <tr><td data-label="받는 곳">공지·광고 서버 (Cloudflare)</td><td data-label="보내는 정보">운영체제 종류, 앱 버전, 언어 (이름·계정 등 개인을 식별하는 정보는 보내지 않으며, 통신 과정에서 접속 IP가 Cloudflare에 전달될 수 있음). 회사는 이 요청을 날짜·운영체제·버전별 실행 횟수로만 셉니다</td><td data-label="언제">앱 시작 시 공지·광고 확인</td></tr>
           <tr><td data-label="받는 곳">이용 통계 서버 (Cloudflare)</td><td data-label="보내는 정보">익명 설치 ID, 운영체제 종류, 앱 버전, 최근 30일 동안 한 운동 종류와 그중 가장 많이 한 종류 (거리·시간·횟수 같은 수치와 날짜·위치는 보내지 않음, 이용 날짜는 서버가 받은 날로 기록)</td><td data-label="언제">하루 한 번, 그날 처음 앱을 열 때</td></tr>
           <tr><td data-label="받는 곳">순위 서버 (Cloudflare)</td><td data-label="보내는 정보">순위용 임의 식별 번호, 종목별 운동 합계(거리·획득 고도·운동 시간·운동 횟수), 기간, 운영체제 종류, 앱 버전</td><td data-label="언제">순위 참여에 동의한 경우에만, 앱을 실행할 때</td></tr>
+          <tr><td data-label="받는 곳">커뮤니티 서버 (Cloudflare)</td><td data-label="보내는 정보">로그인 정보, 닉네임, 글·댓글·사진, 좋아요·신고·차단, 기기 알림 토큰, 운영체제 종류, 앱 버전</td><td data-label="언제">커뮤니티에 로그인하고 이용할 때</td></tr>
+          <tr><td data-label="받는 곳"><a href="https://www.apple.com/kr/legal/privacy/" target="_blank" rel="noopener">Apple</a> / <a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener">Google</a> (로그인)</td><td data-label="보내는 정보">로그인 요청과 로그인 확인. Apple 로그인은 탈퇴할 때 연결 해제 요청</td><td data-label="언제">커뮤니티에 로그인할 때, 탈퇴할 때</td></tr>
+          <tr><td data-label="받는 곳">Apple 푸시 알림 / Google Firebase Cloud Messaging</td><td data-label="보내는 정보">기기 알림 토큰, 알림 문구(예: "○○님이 댓글을 남겼어요"), 열어 볼 글·스토리 번호</td><td data-label="언제">커뮤니티 알림을 휴대폰으로 보낼 때</td></tr>
           <tr><td data-label="받는 곳">광고 노출·클릭 집계 (Cloudflare)</td><td data-label="보내는 정보">광고 번호, 노출·클릭 구분, 운영체제 종류 (설치 ID 등 사람을 구분하는 정보는 보내지 않으며, 회사는 날짜·광고별 횟수로만 셉니다)</td><td data-label="언제">광고 팝업을 띄울 때와 광고를 누를 때</td></tr>
           <tr><td data-label="받는 곳">광고 이미지 (GitHub Pages, octobersky.ai.kr)</td><td data-label="보내는 정보">광고 포스터 이미지 요청 (이미지 서버가 접속 기록을 남길 수 있음)</td><td data-label="언제">광고 팝업을 표시할 때</td></tr>
           <tr><td data-label="받는 곳">Google Play</td><td data-label="보내는 정보">앱 업데이트 확인 요청</td><td data-label="언제">앱 시작 시 (Android)</td></tr>
@@ -356,45 +364,78 @@
         <li>순위 데이터는 제3자에게 제공하지 않으며 광고에 사용하지 않습니다.</li>
       </ul>
 
-      <h2>6. 제3자 제공과 처리 위탁</h2>
+      <h2>6. 커뮤니티 (선택)</h2>
+      <p>커뮤니티는 WOLF 5.0.0부터 제공하며 한국어로만 운영합니다. 로그인하지 않으면 아래 정보를 수집하지 않고, 운동 기록·분석 기능은 로그인 없이 그대로 쓸 수 있습니다.</p>
+      <ul>
+        <li><strong>대상:</strong> 앱에서 커뮤니티에 로그인한 이용자. 만 14세 이상만 가입할 수 있으며 처음 로그인할 때 확인합니다.</li>
+        <li><strong>수집 항목:</strong> Apple·Google 로그인으로 받는 계정 식별 정보(서버에는 알아볼 수 없게 바꾼 값만 저장하며 이름·이메일은 저장하지 않음), 닉네임, 이용자가 쓴 글·댓글, 게시글 사진, 스토리 사진, 좋아요·신고·차단 기록, 알림 목록, 알림을 보내기 위한 기기 알림 토큰, 운영체제 종류, 앱 버전. Apple로 로그인한 경우 탈퇴할 때 Apple 쪽 연결을 끊기 위한 인증 값을 함께 보관합니다.</li>
+        <li><strong>목적:</strong> 커뮤니티(게시판·스토리) 제공, 댓글·좋아요 등 알림 전달, 신고 확인과 이용 규칙 위반 대응.</li>
+        <li><strong>다른 사용자에게 보이는 정보:</strong> 닉네임과 이용자가 올린 글·댓글·사진. 운동 기록은 커뮤니티에 자동으로 올라가지 않습니다.</li>
+        <li><strong>알림:</strong> 내 글·댓글에 댓글이나 좋아요가 달리면 앱 안 알림 목록에 남기고, 휴대폰 알림(푸시)으로도 보냅니다. 푸시는 커뮤니티 &gt; 내 정보의 알림 설정이나 기기 설정에서 끌 수 있습니다. 알림 목록은 90일 뒤 삭제합니다.</li>
+        <li><strong>보관 기간:</strong> 탈퇴하면 글·댓글·사진을 바로 숨기고 3개월 보관한 뒤 삭제합니다. 이용자가 직접 삭제한 글·댓글도 3개월 보관한 뒤 삭제합니다. 스토리는 24시간 뒤 삭제하되, 신고된 스토리는 확인을 위해 최대 3개월 보관합니다. 신고로 숨겨진 글·댓글은 최대 3개월 보관한 뒤 삭제하고, 관리자가 삭제한 것은 즉시 삭제합니다.</li>
+        <li><strong>탈퇴 뒤 제한:</strong> 탈퇴한 닉네임은 3개월 동안 다른 사람이 쓸 수 없고, 탈퇴 후 30일 동안은 다시 가입할 수 없습니다. 이를 위해 알아볼 수 없게 바꾼 계정 값을 그 기간 동안 보관합니다.</li>
+        <li><strong>보관 위치:</strong> 회사 서버(Cloudflare). 사진은 Cloudflare R2에 보관합니다.</li>
+        <li><strong>탈퇴·삭제 방법:</strong> 커뮤니티 메뉴 &gt; 내 정보 &gt; 회원 탈퇴. Apple로 로그인한 경우 탈퇴하면 Apple 쪽 연결도 함께 끊습니다. 로그아웃하면 그 기기로는 알림을 보내지 않습니다.</li>
+        <li>커뮤니티 정보는 제3자에게 판매하거나 제공하지 않으며 광고 대상 선정에 사용하지 않습니다.</li>
+      </ul>
+
+      <h2>7. 스트라바 연결 정보의 서버 보관</h2>
+      <p>WOLF 5.0.0부터 스트라바를 연결한 경우에 적용합니다. 그 전 버전의 앱은 이 정보를 보내지 않습니다.</p>
+      <ul>
+        <li><strong>목적:</strong> 스트라바에 새 운동이나 변화가 있는지 서버가 먼저 알려 주어, 앱이 스트라바를 조회하는 횟수와 로딩 시간을 줄입니다. 또 오랫동안 쓰지 않은 스트라바 연결을 정리합니다.</li>
+        <li><strong>보관 항목:</strong> 알아볼 수 없게 바꾼 스트라바 선수 번호(원래 번호는 저장하지 않음), 암호화한 갱신용 토큰, 스트라바가 알려 준 마지막 변화 시각, 마지막 앱 사용 시각, 연결 해제 여부, 등록 시각.</li>
+        <li><strong>보관하지 않는 것:</strong> 스트라바 접근 토큰(등록할 때 본인 확인에 한 번 쓰고 버림), 운동 기록의 내용(제목·거리·경로·심박 등), 이름·계정 정보.</li>
+        <li><strong>스트라바가 보내는 알림:</strong> 스트라바는 이용자에게 새 운동이나 변화가 생기면 회사 서버에 알려 줍니다. 서버는 이 알림에서 "언제 변화가 있었는지"만 기록하고 운동 내용은 저장하지 않습니다.</li>
+        <li><strong>토큰의 사용:</strong> 서버는 보관한 갱신용 토큰으로 운동 기록을 읽지 않습니다. 이 토큰은 아래의 90일 정리 때 스트라바 연결을 끊는 데에만 한 번 사용합니다.</li>
+        <li><strong>보관 기간:</strong> 앱에서 스트라바 연결을 해제하면 바로 삭제합니다. 스트라바에서 직접 WOLF 연결을 끊으면 보관한 토큰을 바로 삭제합니다. 앱을 마지막으로 쓴 날부터 90일이 지나면 스트라바 연결을 끊고 보관한 정보를 삭제합니다(앱을 다시 쓰려면 스트라바를 다시 연결하면 됩니다).</li>
+        <li><strong>앱만 삭제한 경우:</strong> 연결을 해제하지 않고 앱을 삭제하면 위 정보는 마지막 사용일부터 90일 뒤에 삭제됩니다. 더 빨리 지우려면 앱을 삭제하기 전에 설정 &gt; 외부 서비스 연결에서 스트라바 연결을 해제하거나, 스트라바의 설정 &gt; 내 앱에서 WOLF 연결을 끊어 주세요.</li>
+        <li><strong>보관 위치:</strong> 회사 서버(Cloudflare). 요청 횟수 제한을 위해 접속 IP를 알아볼 수 없게 바꾼 값을 최대 하루 동안 보관합니다.</li>
+        <li>이 정보는 제3자에게 제공하지 않으며 광고에 사용하지 않습니다.</li>
+      </ul>
+
+      <h2>8. 제3자 제공과 처리 위탁</h2>
       <p>회사는 이용자의 개인정보를 제3자에게 판매하거나 제공하지 않습니다. 위 4항의 전송은 이용자가 직접 연결·요청한 서비스 이용을 위한 것입니다. 회사는 개인정보 처리 업무를 외부에 위탁하지 않습니다.</p>
 
-      <h2>7. 보관 기간과 삭제</h2>
+      <h2>9. 보관 기간과 삭제</h2>
       <ul>
-        <li>앱이 처리하는 정보는 이용 통계와 순위 참여 정보를 빼고 모두 이용자 기기에 저장되며, 회사는 별도로 보관하지 않습니다.</li>
+        <li>앱이 처리하는 정보는 이용 통계, 순위 참여 정보, 커뮤니티 정보, 스트라바 연결 정보를 빼고 모두 이용자 기기에 저장되며, 회사는 별도로 보관하지 않습니다.</li>
         <li>이용 통계(익명 설치 ID, 운영체제 종류, 앱 버전, 이용 날짜, 운동 종류)는 개인을 알아볼 수 없는 정보로, 회사 서버(Cloudflare)에 수집일로부터 2년 동안 보관한 뒤 삭제합니다.</li>
         <li>순위 참여 정보는 다음 순위 발표 때까지(월별 합계는 연간 순위 발표 때까지) 보관하며, 동의를 철회하면 즉시 삭제합니다(5항).</li>
-        <li>서비스 연결 해제: 설정 &gt; 외부 서비스 연결에서 해제하면 해당 인증 정보가 기기에서 삭제됩니다. 삼성 헬스는 동기화 사본도 함께 삭제됩니다.</li>
+        <li>커뮤니티 정보는 탈퇴하면 바로 숨기고 3개월 뒤 삭제합니다. 스토리는 24시간 뒤 삭제합니다(6항).</li>
+        <li>스트라바 연결 정보는 앱에서 연결을 해제하면 바로, 그렇지 않으면 마지막 앱 사용일부터 90일 뒤에 삭제합니다(7항).</li>
+        <li>서비스 연결 해제: 설정 &gt; 외부 서비스 연결에서 해제하면 해당 인증 정보가 기기에서 삭제됩니다. 스트라바는 회사 서버에 보관한 연결 정보도, 삼성 헬스는 동기화 사본도 함께 삭제됩니다.</li>
         <li>건강 앱 권한을 완전히 끄려면 애플 건강 또는 삼성 헬스 앱의 설정(데이터 권한)에서 해제할 수 있습니다.</li>
         <li>자출사 연동 정보는 자출사 연동 화면에서 삭제할 수 있습니다.</li>
-        <li>앱을 삭제하면 기기에 저장된 모든 정보가 함께 삭제됩니다.</li>
+        <li>앱을 삭제하면 기기에 저장된 모든 정보가 함께 삭제됩니다. 회사 서버의 커뮤니티 정보는 탈퇴해야 삭제되며, 스트라바 연결 정보는 7항에 따라 삭제됩니다.</li>
         <li>스트라바·삼성 헬스·자출사에 이미 저장된 기록은 각 서비스에서 삭제해야 합니다.</li>
       </ul>
 
-      <h2>8. 이용자의 권리</h2>
-      <p>이용자는 언제든지 서비스 연결을 해제하거나, 기기 설정에서 위치·알림 권한을 끄거나, 앱을 삭제하여 정보 처리를 중단할 수 있습니다. 회사 서버에는 이용자의 개인정보가 없으므로 열람·정정·삭제 요청은 대부분 앱과 각 서비스에서 직접 할 수 있으며, 문의가 있으면 아래 연락처로 연락해 주세요. 앱을 삭제하면 기기에 있던 익명 설치 ID도 함께 지워져, 이후 기록은 이전 이용 통계와 연결되지 않습니다. 순위 참여는 설정 &gt; 순위 참여에서 언제든 철회할 수 있으며, 철회하면 서버의 순위 데이터가 바로 삭제됩니다.</p>
+      <h2>10. 이용자의 권리</h2>
+      <p>이용자는 언제든지 서비스 연결을 해제하거나, 기기 설정에서 위치·알림 권한을 끄거나, 앱을 삭제하여 정보 처리를 중단할 수 있습니다. 커뮤니티에 가입하지 않았다면 회사 서버에는 이용자를 알아볼 수 있는 정보가 없으며, 열람·정정·삭제는 대부분 앱과 각 서비스에서 직접 할 수 있습니다. 커뮤니티에서는 내 글·댓글·닉네임을 직접 고치거나 지울 수 있고, 내 정보 &gt; 회원 탈퇴로 탈퇴할 수 있습니다. 스트라바 연결 정보는 설정 &gt; 외부 서비스 연결에서 연결을 해제하면 삭제됩니다. 문의가 있으면 아래 연락처로 연락해 주세요. 앱을 삭제하면 기기에 있던 익명 설치 ID도 함께 지워져, 이후 기록은 이전 이용 통계와 연결되지 않습니다. 순위 참여는 설정 &gt; 순위 참여에서 언제든 철회할 수 있으며, 철회하면 서버의 순위 데이터가 바로 삭제됩니다.</p>
 
-      <h2>9. 안전성 확보 조치</h2>
+      <h2>11. 안전성 확보 조치</h2>
       <ul>
-        <li>스트라바 인증 토큰과 자출사 비밀번호는 기기의 보안 저장소(Android Keystore / iOS 키체인)를 이용해 암호화해 저장합니다.</li>
+        <li>스트라바 인증 토큰과 자출사 비밀번호, 커뮤니티 로그인 정보는 기기의 보안 저장소(Android Keystore / iOS 키체인)를 이용해 암호화해 저장합니다.</li>
+        <li>회사 서버에 보관하는 스트라바 갱신용 토큰은 암호화(AES-GCM)해 저장하고, 스트라바 선수 번호와 커뮤니티 계정 식별 정보는 알아볼 수 없게 바꾼 값으로만 저장합니다. 이 값들은 관리 화면이나 기록(로그)에 표시하지 않습니다.</li>
+        <li>커뮤니티 사진은 외부에 공개되지 않는 저장소에 두고, 로그인한 이용자의 앱 요청에만 내보냅니다.</li>
         <li>앱이 저장하는 정보는 앱 전용 저장 공간에 있어 다른 앱이 읽을 수 없습니다.</li>
-        <li>스트라바·카카오·공지·이용 통계·순위 서버와의 통신은 보안 연결(HTTPS)을 사용합니다.</li>
+        <li>스트라바·카카오·공지·이용 통계·순위·커뮤니티·스트라바 연결 서버와의 통신은 보안 연결(HTTPS)을 사용합니다.</li>
       </ul>
 
-      <h2>10. 아동의 개인정보</h2>
-      <p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다.</p>
+      <h2>12. 아동의 개인정보</h2>
+      <p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다. 커뮤니티는 만 14세 이상만 가입할 수 있고, 처음 로그인할 때 이를 확인합니다.</p>
 
-      <h2>11. 개인정보 보호책임자 및 문의</h2>
+      <h2>13. 개인정보 보호책임자 및 문의</h2>
       <div class="contact">
         <div><span class="contact-label">개인정보 보호책임자</span>윤영민(대표)</div>
         <div><span class="contact-label">운영자</span>October Sky</div>
         <div><span class="contact-label">이메일</span><a href="mailto:octobersky0515@naver.com">octobersky0515@naver.com</a></div>
       </div>
 
-      <h2>12. 방침의 변경</h2>
+      <h2>14. 방침의 변경</h2>
       <p>이 방침이 바뀌면 이 페이지에 시행일과 함께 게시합니다. 중요한 변경은 앱 공지로도 알립니다.</p>
-      <p>이번 개정(2026년 12월 1일)에서 추가된 순위 기능(5항)과 이용 통계의 운동 종류는 WOLF 4.4.0 버전부터 적용되며, 그 전 버전의 앱은 이 정보를 보내지 않습니다.</p>
-      <p class="prev">이전 버전: 2026년 11월 6일, 2026년 11월 4일, 2026년 11월 3일, 2026년 7월 7일</p>
+      <p>이번 개정(2027년 1월 1일)에서 추가된 커뮤니티(6항)와 스트라바 연결 정보의 서버 보관(7항)은 WOLF 5.0.0 버전부터 적용되며, 그 전 버전의 앱은 이 정보를 보내지 않습니다. 순위 기능(5항)과 이용 통계의 운동 종류는 WOLF 4.4.0 버전부터 적용됩니다.</p>
+      <p class="prev">이전 버전: 2026년 12월 1일, 2026년 11월 6일, 2026년 11월 4일, 2026년 11월 3일, 2026년 7월 7일</p>
     </div>
 
     <div class="lang-en" lang="en" hidden>
@@ -403,12 +444,14 @@
       <div class="summary">
         <div class="summary-title">Summary</div>
         <ul>
-          <li>There is no account sign-up, and we do not store your individual workouts, health, or location data on our servers.</li>
+          <li>Workout tracking and analysis need no account, and we do not store your individual workouts, health, or location data on our servers.</li>
           <li>Workouts are read directly from the services you connect (Strava, Apple Health, Samsung Health) and processed only on your device.</li>
           <li>Workouts are sent to Strava, Samsung Health, or 자출사 (bikejcs.com) only when you ask.</li>
           <li>Health data is never used for advertising, sold, or shared with third parties.</li>
           <li>To count how many people use the App and which kinds of workouts they do, only a random <strong>anonymous install ID</strong> created on first launch, the date of use, platform, app version, and the <strong>workout types</strong> you did in the last 30 days are sent to our server. No name, device identifier, or advertising ID is used.</li>
           <li><strong>Rankings are optional.</strong> Only if you agree to take part, your workout totals per sport (distance, elevation gain, workout time, number of workouts) are sent. You can withdraw at any time in Settings, and your data is deleted right away.</li>
+          <li><strong>The Community is optional</strong> (from WOLF 5.0.0, Korean only). Only if you sign in with Apple or Google, your nickname and the posts, comments, and photos you upload are stored on our server. When you delete your account they are hidden at once and deleted after 3 months.</li>
+          <li>From WOLF 5.0.0, when you connect Strava, your <strong>Strava connection details (an encrypted refresh token)</strong> are kept on our server so the App can quickly tell whether there is anything new. The server never uses them to read your workouts, and if you do not use the App for 90 days it disconnects Strava and deletes them.</li>
         </ul>
       </div>
 
@@ -417,7 +460,8 @@
         <thead><tr><th scope="col">Category</th><th scope="col">Data</th><th scope="col">Purpose</th><th scope="col">Stored</th></tr></thead>
         <tbody>
           <tr><td data-label="Category">App settings</td><td data-label="Data">Units, goals, week start, language, theme, gear and maintenance (mileage) items, hidden workouts, widget settings</td><td data-label="Purpose">Providing app features</td><td data-label="Stored">On device</td></tr>
-          <tr><td data-label="Category">Strava</td><td data-label="Data">Strava access token; workouts (type, date, distance, time, route, elevation, heart rate, cadence, power); gear</td><td data-label="Purpose">Showing and analyzing workouts, gear distance</td><td data-label="Stored">Token in the device's secure storage; workouts used for display only</td></tr>
+          <tr><td data-label="Category">Strava</td><td data-label="Data">Strava access token; workouts (type, date, distance, time, route, elevation, heart rate, cadence, power); gear</td><td data-label="Purpose">Showing and analyzing workouts, gear distance</td><td data-label="Stored">Token in the device's secure storage; workouts used for display only (from 5.0.0 the refresh token is also kept encrypted on our server — see the next row and section 7)</td></tr>
+          <tr><td data-label="Category">Strava connection details (from 5.0.0)</td><td data-label="Data">Your Strava athlete number converted into an unrecognizable value, the encrypted refresh token, the time of the last change reported by Strava, the time you last used the App, whether the connection was revoked, and the registration time</td><td data-label="Purpose">Telling the App whether there are new workouts (fewer Strava requests and faster loading); disconnecting connections that have not been used for a long time</td><td data-label="Stored">Our server (Cloudflare); the app key in the device's secure storage — see section 7</td></tr>
           <tr><td data-label="Category">Apple Health (iOS)</td><td data-label="Data">Workouts, routes, heart rate and other types you allow</td><td data-label="Purpose">Showing and analyzing workouts</td><td data-label="Stored">On device</td></tr>
           <tr><td data-label="Category">Samsung Health (Android)</td><td data-label="Data">Exercise (type, time, distance, speed, elevation, heart rate/cadence/power logs), exercise routes, heart rate</td><td data-label="Purpose">Showing and analyzing workouts; saving workouts recorded in WOLF if you choose</td><td data-label="Stored">On device (including a synced copy for fast loading)</td></tr>
           <tr><td data-label="Category">Location</td><td data-label="Data">GPS location (latitude, longitude, altitude, time)</td><td data-label="Purpose">Map display and route recording in RUN</td><td data-label="Stored">On device</td></tr>
@@ -425,10 +469,11 @@
           <tr><td data-label="Category">자출사 (optional)</td><td data-label="Data">자출사 ID and password, default fare, weight, start/end areas (neighborhood names), ride details to register (date, type, distance, time)</td><td data-label="Purpose">Registering rides and viewing your commute log on 자출사 when you ask</td><td data-label="Stored">On device (password in secure storage)</td></tr>
           <tr><td data-label="Category">Usage statistics</td><td data-label="Data">Anonymous install ID (a random value created on first launch), platform, app version, date of use, workout types you did in the last 30 days (groups such as cycling or running, and specific types) and the type you did most</td><td data-label="Purpose">Counting daily and monthly users and usage by app version; understanding which workout types users do (internal reference only)</td><td data-label="Stored">Install ID on device; usage records on our server (Cloudflare)</td></tr>
           <tr><td data-label="Category">Rankings (optional)</td><td data-label="Data">A random ranking ID (separate from the install ID), workout totals per sport (distance, elevation gain, workout time, number of workouts), period (week, month, year), platform, app version</td><td data-label="Purpose">Calculating and showing weekly, monthly, and yearly rankings among participants</td><td data-label="Stored">Ranking ID on device; totals on our server (Cloudflare) — see section 5</td></tr>
+          <tr><td data-label="Category">Community (optional, from 5.0.0)</td><td data-label="Data">The account identifier from Sign in with Apple or Google (stored only as an unrecognizable value), nickname, your posts and comments, post photos, story photos, likes, reports and blocks, your notification list, the device push token used to send notifications, platform, app version</td><td data-label="Purpose">Providing the Community (boards and stories), delivering notifications such as comments and likes, reviewing reports and handling rule violations</td><td data-label="Stored">Our server (Cloudflare; photos in Cloudflare R2); sign-in details in the device's secure storage — see section 6</td></tr>
           <tr><td data-label="Category">Notice and ad pop-ups</td><td data-label="Data">Pop-ups you dismissed with "Don't show again" or "Don't show today"</td><td data-label="Purpose">Not showing the same notice or ad again</td><td data-label="Stored">On device</td></tr>
         </tbody>
       </table></div>
-      <p>The App does not collect your name, phone number, or email address.</p>
+      <p>Workout tracking and analysis need no account. Even when you sign in to the Community, we do not store your name, phone number, or email address.</p>
 
       <h2>2. Health and Workout Data (Apple Health, Samsung Health)</h2>
       <ul>
@@ -456,12 +501,16 @@
         <thead><tr><th scope="col">Recipient</th><th scope="col">Information</th><th scope="col">When</th></tr></thead>
         <tbody>
           <tr><td data-label="Recipient"><a href="https://www.strava.com/legal/privacy" target="_blank" rel="noopener">Strava</a></td><td data-label="Information">Authentication, workout requests, RUN recordings as GPX (if chosen), edited titles and descriptions</td><td data-label="When">When you connect and use Strava</td></tr>
+          <tr><td data-label="Recipient">Strava connection server (Cloudflare)</td><td data-label="Information">Your Strava access token (used once to confirm it is you, never stored) and refresh token, the app key, and the time you last checked</td><td data-label="When">From 5.0.0: when you connect Strava, when the refresh token changes, and when the App checks for new workouts</td></tr>
           <tr><td data-label="Recipient"><a href="https://www.samsung.com/us/account/privacy-policy/" target="_blank" rel="noopener">Samsung Health</a> (the Samsung Health app on your device)</td><td data-label="Information">RUN recordings (type, time, distance, route, elevation), if chosen</td><td data-label="When">When "Save RUN recordings to" is Samsung Health</td></tr>
           <tr><td data-label="Recipient">자출사 (bikejcs.com)</td><td data-label="Information">자출사 ID and password; ride details (date, type, distance, time, fare, weight, start/via/end neighborhood names)</td><td data-label="When">When you tap "Register to Log" or open the commute log</td></tr>
           <tr><td data-label="Recipient">Kakao Map / OpenStreetMap</td><td data-label="Information">The map area needed to draw the map (map providers may keep access logs)</td><td data-label="When">When a map is shown (Kakao in Korea, OpenStreetMap elsewhere)</td></tr>
           <tr><td data-label="Recipient">Notice and ad server (Cloudflare)</td><td data-label="Information">Platform, app version, language (no name or account; your IP address may reach Cloudflare as part of the connection). We count these requests only as launches per day, platform, and version</td><td data-label="When">When the App starts, to check for notices and ads</td></tr>
           <tr><td data-label="Recipient">Usage statistics server (Cloudflare)</td><td data-label="Information">Anonymous install ID, platform, app version, workout types you did in the last 30 days and the type you did most (no distances, times, counts, dates, or locations; the date is recorded as the day the server receives it)</td><td data-label="When">Once a day, the first time you open the App that day</td></tr>
           <tr><td data-label="Recipient">Rankings server (Cloudflare)</td><td data-label="Information">Random ranking ID, workout totals per sport (distance, elevation gain, workout time, number of workouts), period, platform, app version</td><td data-label="When">Only if you agreed to join rankings, when the App starts</td></tr>
+          <tr><td data-label="Recipient">Community server (Cloudflare)</td><td data-label="Information">Sign-in details, nickname, posts, comments and photos, likes, reports and blocks, device push token, platform, app version</td><td data-label="When">When you sign in to and use the Community</td></tr>
+          <tr><td data-label="Recipient"><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple</a> / <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google</a> (sign-in)</td><td data-label="Information">Sign-in requests and verification; for Sign in with Apple, a request to revoke the connection when you delete your account</td><td data-label="When">When you sign in to the Community or delete your account</td></tr>
+          <tr><td data-label="Recipient">Apple Push Notification service / Google Firebase Cloud Messaging</td><td data-label="Information">Device push token, the notification text (for example, "… left a comment"), and the number of the post or story to open</td><td data-label="When">When a Community notification is sent to your phone</td></tr>
           <tr><td data-label="Recipient">Ad view and click counts (Cloudflare)</td><td data-label="Information">Ad number, whether it was viewed or clicked, platform (no install ID or anything that tells users apart; we count these only per day and ad)</td><td data-label="When">When an ad pop-up is shown and when you tap an ad</td></tr>
           <tr><td data-label="Recipient">Ad images (GitHub Pages, octobersky.ai.kr)</td><td data-label="Information">Requests for ad poster images (the image host may keep access logs)</td><td data-label="When">When an ad pop-up is shown</td></tr>
           <tr><td data-label="Recipient">Google Play</td><td data-label="Information">App update check</td><td data-label="When">When the App starts (Android)</td></tr>
@@ -483,45 +532,78 @@
         <li>Ranking data is never shared with third parties or used for advertising.</li>
       </ul>
 
-      <h2>6. Sharing and Processing by Others</h2>
+      <h2>6. Community (Optional)</h2>
+      <p>The Community is available from WOLF 5.0.0 and is offered in Korean only; it is hidden when the App is used in English. If you do not sign in, none of the information below is collected, and workout tracking and analysis work without signing in.</p>
+      <ul>
+        <li><strong>Who:</strong> Users who sign in to the Community in the App. You must be 14 or older, which is confirmed the first time you sign in.</li>
+        <li><strong>Data collected:</strong> The account identifier from Sign in with Apple or Google (only an unrecognizable value is stored; your name and email are not stored), nickname, your posts and comments, post photos, story photos, likes, reports and blocks, your notification list, the device push token used to send notifications, platform, and app version. If you sign in with Apple, a credential needed to revoke the Apple connection when you delete your account is also kept.</li>
+        <li><strong>Purpose:</strong> Providing the Community (boards and stories), delivering notifications such as comments and likes, reviewing reports and handling rule violations.</li>
+        <li><strong>What other users see:</strong> Your nickname and the posts, comments, and photos you upload. Workouts are never posted to the Community automatically.</li>
+        <li><strong>Notifications:</strong> When someone comments on or likes your post or comment, it is added to your in-app notification list and also sent as a push notification. You can turn push off in Community &gt; My Info or in your device settings. The notification list is deleted after 90 days.</li>
+        <li><strong>Retention:</strong> When you delete your account, your posts, comments, and photos are hidden at once and deleted after 3 months. Posts and comments you delete yourself are also deleted after 3 months. Stories are deleted after 24 hours, but a reported story may be kept for up to 3 months for review. Posts and comments hidden after reports are kept for up to 3 months and then deleted; anything an administrator deletes is removed immediately.</li>
+        <li><strong>After you leave:</strong> Your nickname cannot be used by anyone else for 3 months, and you cannot sign up again for 30 days. An unrecognizable value of your account is kept for that period for this purpose.</li>
+        <li><strong>Storage:</strong> Our server (Cloudflare). Photos are stored in Cloudflare R2.</li>
+        <li><strong>Deleting your account:</strong> Community menu &gt; My Info &gt; Delete account. If you signed in with Apple, the Apple connection is revoked as well. When you sign out, notifications are no longer sent to that device.</li>
+        <li>Community data is never sold or shared with third parties or used to target advertising.</li>
+      </ul>
+
+      <h2>7. Strava Connection Details Kept on Our Server</h2>
+      <p>This applies when you connect Strava in WOLF 5.0.0 or later. Earlier versions of the App do not send this information.</p>
+      <ul>
+        <li><strong>Purpose:</strong> The server tells the App whether Strava has anything new, so the App makes fewer Strava requests and loads faster. It is also used to clean up Strava connections that have not been used for a long time.</li>
+        <li><strong>Data kept:</strong> Your Strava athlete number converted into an unrecognizable value (the original number is not stored), the encrypted refresh token, the time of the last change reported by Strava, the time you last used the App, whether the connection was revoked, and the registration time.</li>
+        <li><strong>Not kept:</strong> Your Strava access token (used once to confirm it is you, then discarded), the content of your workouts (titles, distances, routes, heart rate, and so on), your name or account details.</li>
+        <li><strong>Notices from Strava:</strong> Strava notifies our server when you have a new workout or a change. The server records only when the change happened and does not store the workout itself.</li>
+        <li><strong>Use of the token:</strong> The server never uses the stored refresh token to read your workouts. It is used only once, to disconnect Strava in the 90-day cleanup described below.</li>
+        <li><strong>Retention:</strong> Deleted immediately when you disconnect Strava in the App. If you revoke WOLF on Strava's side, the stored token is deleted immediately. If you do not use the App for 90 days, the Strava connection is revoked and the stored details are deleted (you can simply connect Strava again later).</li>
+        <li><strong>If you only delete the App:</strong> If you delete the App without disconnecting, these details are deleted 90 days after your last use. To remove them sooner, disconnect Strava in Settings &gt; Connections before deleting the App, or revoke WOLF in Strava under Settings &gt; My Apps.</li>
+        <li><strong>Storage:</strong> Our server (Cloudflare). To limit request rates, an unrecognizable value of your IP address is kept for up to one day.</li>
+        <li>This information is never shared with third parties or used for advertising.</li>
+      </ul>
+
+      <h2>8. Sharing and Processing by Others</h2>
       <p>We do not sell or share your personal information with third parties. The transfers in section 4 happen only to provide services you connect or request. We do not outsource the processing of personal information.</p>
 
-      <h2>7. Retention and Deletion</h2>
+      <h2>9. Retention and Deletion</h2>
       <ul>
-        <li>Apart from usage statistics and ranking data, all information the App handles is stored on your device; we keep no separate copy.</li>
+        <li>Apart from usage statistics, ranking data, Community data, and Strava connection details, all information the App handles is stored on your device; we keep no separate copy.</li>
         <li>Usage statistics (anonymous install ID, platform, app version, date of use, workout types) cannot identify you and are kept on our server (Cloudflare) for 2 years from collection, then deleted.</li>
         <li>Ranking data is kept until the next ranking announcement (monthly totals until the yearly announcement) and deleted immediately if you withdraw (section 5).</li>
-        <li>Disconnecting a service in Settings &gt; Connections deletes its credentials from your device. For Samsung Health, the synced copy is also deleted.</li>
+        <li>Community data is hidden at once when you delete your account and deleted after 3 months. Stories are deleted after 24 hours (section 6).</li>
+        <li>Strava connection details are deleted immediately when you disconnect in the App, or otherwise 90 days after you last used the App (section 7).</li>
+        <li>Disconnecting a service in Settings &gt; Connections deletes its credentials from your device. For Strava, the connection details on our server are also deleted; for Samsung Health, the synced copy is also deleted.</li>
         <li>To fully revoke health access, turn it off in Apple Health or Samsung Health settings (data permissions).</li>
         <li>자출사 connection details can be deleted on the 자출사 settings screen.</li>
-        <li>Deleting the App removes all information stored by it on your device.</li>
+        <li>Deleting the App removes all information stored by it on your device. Community data on our server is deleted only when you delete your account, and Strava connection details are deleted as described in section 7.</li>
         <li>Workouts already saved to Strava, Samsung Health, or 자출사 must be deleted in those services.</li>
       </ul>
 
-      <h2>8. Your Rights</h2>
-      <p>You can stop processing at any time by disconnecting a service, turning off location or notification permissions in your device settings, or deleting the App. Because we hold no personal information on our servers, most access, correction, and deletion can be done directly in the App and the connected services. For any questions, contact us below. Deleting the App also deletes the anonymous install ID on your device, so later use is not linked to earlier usage statistics. You can withdraw from rankings at any time in Settings &gt; Rankings, and your ranking data on the server is deleted right away.</p>
+      <h2>10. Your Rights</h2>
+      <p>You can stop processing at any time by disconnecting a service, turning off location or notification permissions in your device settings, or deleting the App. Unless you have joined the Community, our servers hold nothing that identifies you, and most access, correction, and deletion can be done directly in the App and the connected services. In the Community you can edit or delete your own posts, comments, and nickname, and delete your account in My Info &gt; Delete account. Strava connection details are deleted when you disconnect Strava in Settings &gt; Connections. For any questions, contact us below. Deleting the App also deletes the anonymous install ID on your device, so later use is not linked to earlier usage statistics. You can withdraw from rankings at any time in Settings &gt; Rankings, and your ranking data on the server is deleted right away.</p>
 
-      <h2>9. Security</h2>
+      <h2>11. Security</h2>
       <ul>
-        <li>The Strava access token and 자출사 password are encrypted using the device's secure storage (Android Keystore / iOS Keychain).</li>
+        <li>The Strava access token, 자출사 password, and Community sign-in details are encrypted using the device's secure storage (Android Keystore / iOS Keychain).</li>
+        <li>The Strava refresh token kept on our server is stored encrypted (AES-GCM), and your Strava athlete number and Community account identifier are stored only as unrecognizable values. None of these are shown in our admin pages or logs.</li>
+        <li>Community photos are kept in storage that is not publicly accessible and are served only to signed-in users of the App.</li>
         <li>Data stored by the App is kept in app-private storage that other apps cannot read.</li>
-        <li>Connections to Strava, Kakao, and our notice, usage statistics, and rankings servers use HTTPS.</li>
+        <li>Connections to Strava, Kakao, and our notice, usage statistics, rankings, Community, and Strava connection servers use HTTPS.</li>
       </ul>
 
-      <h2>10. Children</h2>
-      <p>The App is not directed to children under 14 and does not knowingly collect their personal information.</p>
+      <h2>12. Children</h2>
+      <p>The App is not directed to children under 14 and does not knowingly collect their personal information. Only people aged 14 or older can join the Community, which is confirmed the first time you sign in.</p>
 
-      <h2>11. Privacy Officer and Contact</h2>
+      <h2>13. Privacy Officer and Contact</h2>
       <div class="contact">
         <div><span class="contact-label">Privacy Officer</span>Youngmin Yun (Representative)</div>
         <div><span class="contact-label">Operator</span>October Sky</div>
         <div><span class="contact-label">Email</span><a href="mailto:octobersky0515@naver.com">octobersky0515@naver.com</a></div>
       </div>
 
-      <h2>12. Changes</h2>
+      <h2>14. Changes</h2>
       <p>If this policy changes, the updated version will be posted on this page with its effective date. Important changes will also be announced in the App.</p>
-      <p>Rankings (section 5) and the workout types in usage statistics, added in this revision (December 1, 2026), apply from WOLF version 4.4.0. Earlier versions of the App do not send this information.</p>
-      <p class="prev">Previous versions: November 6, 2026; November 4, 2026; November 3, 2026; July 7, 2026</p>
+      <p>The Community (section 6) and the Strava connection details kept on our server (section 7), added in this revision (January 1, 2027), apply from WOLF version 5.0.0. Earlier versions of the App do not send this information. Rankings (section 5) and the workout types in usage statistics apply from WOLF version 4.4.0.</p>
+      <p class="prev">Previous versions: December 1, 2026; November 6, 2026; November 4, 2026; November 3, 2026; July 7, 2026</p>
     </div>
     </div>
   </section>
